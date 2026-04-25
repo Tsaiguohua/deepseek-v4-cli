@@ -1,0 +1,27 @@
+{
+  "name": "deepseek-v4-cli",
+  "version": "0.1.0",
+  "description": "A small DeepSeek V4 command line client with Pro, Flash, and thinking mode support.",
+  "type": "module",
+  "bin": {
+    "ds": "./bin/ds.mjs"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-v4",
+    "cli",
+    "thinking"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "check": "node --check ./bin/ds.mjs"
+  }
+}
